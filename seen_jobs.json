@@ -3083,6 +3083,10 @@
       "title": "SDET III, Amazon Leo, Leo Customer Terminals Applications & Networking Team",
       "url": "https://www.amazon.jobs/en/jobs/10613384/sdet-iii-amazon-leo-leo-customer-terminals-applications-networking-team"
     },
+    "10617881": {
+      "title": "Sr. Software Development Engineer, Leo Production Engineering Platforms",
+      "url": "https://www.amazon.jobs/en/jobs/10617881/sr-software-development-engineer-leo-production-engineering-platforms"
+    },
     "10617054": {
       "title": "Software Development Engineer II, ICON",
       "url": "https://www.amazon.jobs/en/jobs/10617054/software-development-engineer-ii-icon"
@@ -9035,6 +9039,10 @@
       "title": "SW Automation Student, Annapurna Labs",
       "url": "https://www.amazon.jobs/en/jobs/10503596/sw-automation-student-annapurna-labs"
     },
+    "10503558": {
+      "title": "\u3010Class of 2028 & 2029 | Internship\u3011Software Development Engineer, Amazon International Stores",
+      "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineer-amazon-international-stores"
+    },
     "10502946": {
       "title": " Software Development Engineer, AWS OpenSearch",
       "url": "https://www.amazon.jobs/en/jobs/10502946/software-development-engineer-aws-opensearch"
@@ -9482,10 +9490,6 @@
     "10503911": {
       "title": "Software Development Engineer, AWS - Amazon EKS",
       "url": "https://www.amazon.jobs/en/jobs/10503911/software-development-engineer-aws-amazon-eks"
-    },
-    "10488930": {
-      "title": "Software Development Engineer, Ads Core Services",
-      "url": "https://www.amazon.jobs/en/jobs/10488930/software-development-engineer-ads-core-services"
     },
     "10496215": {
       "title": "Software Development Engineer II, S3 API Experience",
@@ -10626,10 +10630,6 @@
     "10404238": {
       "title": "Sr. Software Dev Engineer, Amazon Leo Customer Terminals",
       "url": "https://www.amazon.jobs/en/jobs/10404238/sr-software-dev-engineer-amazon-leo-customer-terminals"
-    },
-    "10404387": {
-      "title": "Sr. Software Development Engineer, Amazon Shopping (Rufus)",
-      "url": "https://www.amazon.jobs/en/jobs/10404387/sr-software-development-engineer-amazon-shopping-rufus"
     }
   },
   "Waters Corporation": {
@@ -27537,6 +27537,10 @@
   "CBRE": {},
   "Microsoft": {},
   "Salesforce": {
+    "/job/India---Bangalore/Salesforce-Experience-Architect_JR367123": {
+      "title": "Salesforce User experience / Experience / UX Architect",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Experience-Architect_JR367123"
+    },
     "/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157": {
       "title": "Manager/Senior Manager, Technical Consulting  (Salesforce Exp mandatory)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157"
@@ -28176,10 +28180,6 @@
     "/job/India---Hyderabad/Software-Engineering-PMTS_JR359744": {
       "title": "Software Engineering PMTS (Apache, Kafka, Terraform)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744"
-    },
-    "/job/India---Hyderabad/Senior-Accountant---Revenue-Accounting_JR367163": {
-      "title": "Senior Accountant - Revenue Accounting",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Accountant---Revenue-Accounting_JR367163"
     },
     "/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": {
       "title": "Senior Technical Consultant \u2013 Salesforce Revenue Cloud | CPQ Experience Mandatory",
@@ -37640,13 +37640,13 @@
       "title": "Director, Supplier Relations APAC",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8195222"
     },
-    "8386095": {
-      "title": "Fraud Specialist, Supplier Operations & Governance ",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8386095"
-    },
     "8292798": {
       "title": "Fraud Specialist, Supplier Operations & Governance ",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8292798"
+    },
+    "8386095": {
+      "title": "Fraud Specialist, Supplier Operations & Governance ",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8386095"
     },
     "8240487": {
       "title": "Machine Learning Engineer 2",
@@ -37660,13 +37660,13 @@
       "title": "Machine Learning Engineer (L3)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587"
     },
-    "8125581": {
-      "title": "New Business Account Executive",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8125581"
-    },
     "8385420": {
       "title": "New Business Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8385420"
+    },
+    "8125581": {
+      "title": "New Business Account Executive",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8125581"
     },
     "6372770": {
       "title": "New Business Account Executive ",
@@ -37696,13 +37696,13 @@
       "title": "Phone Numbers Operations Specialist 2",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8355801"
     },
-    "8346263": {
-      "title": "Phone Number specialist 1",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8346263"
-    },
     "8334053": {
       "title": "Phone Number specialist 1",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8334053"
+    },
+    "8346263": {
+      "title": "Phone Number specialist 1",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8346263"
     },
     "8405801": {
       "title": "Presales Architect",
@@ -37816,6 +37816,10 @@
       "title": "Senior/Staff Applied Research Software Engineer",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449"
     },
+    "7993959": {
+      "title": "Senior / Staff Applied Research Software Engineer - Emerging Tech",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/7993959"
+    },
     "8328586": {
       "title": "Senior Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8328586"
@@ -37836,13 +37840,13 @@
       "title": "Software Development Engineer (L2)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8443786"
     },
-    "8443790": {
-      "title": "Software Development Engineer (L3)",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8443790"
-    },
     "8443792": {
       "title": "Software Development Engineer (L3)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8443792"
+    },
+    "8443790": {
+      "title": "Software Development Engineer (L3)",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8443790"
     },
     "8405809": {
       "title": "Software Engineer (L2) Supernetwork",
@@ -37924,6 +37928,10 @@
       "title": "Strategic Account Excecutive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8076981"
     },
+    "8160532": {
+      "title": "Strategic Account Executive",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8160532"
+    },
     "8411656": {
       "title": "Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8411656"
@@ -37932,17 +37940,13 @@
       "title": "Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8330326"
     },
-    "8350289": {
-      "title": "Strategic Account Executive",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8350289"
-    },
-    "8160532": {
-      "title": "Strategic Account Executive",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8160532"
-    },
     "8405824": {
       "title": "Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405824"
+    },
+    "8350289": {
+      "title": "Strategic Account Executive",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8350289"
     },
     "8405815": {
       "title": "Strategic Account Executive 3 (Central EMEA)",
