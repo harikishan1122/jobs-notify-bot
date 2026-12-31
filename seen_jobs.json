@@ -2739,6 +2739,18 @@
       "title": "Data Engineer II, LEO GIS Geospatial Team",
       "url": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team"
     },
+    "10639341": {
+      "title": "Software Development Engineer II, AFX",
+      "url": "https://www.amazon.jobs/en/jobs/10639341/software-development-engineer-ii-afx"
+    },
+    "10639340": {
+      "title": "Software Development Engineer II, AFX",
+      "url": "https://www.amazon.jobs/en/jobs/10639340/software-development-engineer-ii-afx"
+    },
+    "10639342": {
+      "title": "Software Development Engineer II, AFX",
+      "url": "https://www.amazon.jobs/en/jobs/10639342/software-development-engineer-ii-afx"
+    },
     "10636599": {
       "title": "Software Development Engineer II, Amazon Security Data Engineering, BOAT",
       "url": "https://www.amazon.jobs/en/jobs/10636599/software-development-engineer-ii-amazon-security-data-engineering-boat"
@@ -2846,10 +2858,6 @@
     "10633694": {
       "title": "Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program",
       "url": "https://www.amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program"
-    },
-    "10633697": {
-      "title": "Jr. Software Development Engineer - Vancouver, BC, Jr. Developer Program",
-      "url": "https://www.amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program"
     },
     "10633466": {
       "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
@@ -4711,10 +4719,6 @@
       "title": "Software Development Engineer II, Auth Platform",
       "url": "https://www.amazon.jobs/en/jobs/10630351/software-development-engineer-ii-auth-platform"
     },
-    "10624586": {
-      "title": "Software Development Engineer (L5), Veritas",
-      "url": "https://www.amazon.jobs/en/jobs/10624586/software-development-engineer-l5-veritas"
-    },
     "10612930": {
       "title": "Research Scientist II - AMZ10563924",
       "url": "https://www.amazon.jobs/en/jobs/10612930/research-scientist-ii-amz10563924"
@@ -5478,10 +5482,6 @@
     "10606680": {
       "title": "Software Development Engineer, Neuron Developer Experiences Team",
       "url": "https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team"
-    },
-    "10606506": {
-      "title": "Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software",
-      "url": "https://www.amazon.jobs/en/jobs/10606506/sr-software-dev-engineer-amazon-leo-customer-terminal-software"
     },
     "10606504": {
       "title": "Software Dev Engineer, Amazon Leo Customer Terminal Software",
@@ -7503,6 +7503,10 @@
       "title": "Software Dev Engineer II, SCOT-FO, Shipment Optimization (ATROPS)",
       "url": "https://www.amazon.jobs/en/jobs/10583586/software-dev-engineer-ii-scot-fo-shipment-optimization-atrops"
     },
+    "10595517": {
+      "title": "Software Development Engineer I",
+      "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i"
+    },
     "10617258": {
       "title": "Software Dev Engineer II, EC2 Nitro NCS",
       "url": "https://www.amazon.jobs/en/jobs/10617258/software-dev-engineer-ii-ec2-nitro-ncs"
@@ -9023,10 +9027,6 @@
       "title": "Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2026, Amazon Dedicated Cloud (ADC)",
       "url": "https://www.amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc"
     },
-    "10557089": {
-      "title": "Software Development Engineer, Transit Gateway",
-      "url": "https://www.amazon.jobs/en/jobs/10557089/software-development-engineer-transit-gateway"
-    },
     "10553150": {
       "title": "Software Development Engineer II, Compliance and Safety Services, Amazon Stores, Compliance and Safety Services (CoSS), Amazon Stores",
       "url": "https://www.amazon.jobs/en/jobs/10553150/software-development-engineer-ii-compliance-and-safety-services-amazon-stores-compliance-and-safety-services-coss-amazon-stores"
@@ -10315,10 +10315,6 @@
       "title": "Embedded SDE, Leo Payload",
       "url": "https://www.amazon.jobs/en/jobs/10449656/embedded-sde-leo-payload"
     },
-    "10449376": {
-      "title": "Sr. Software Development Engineer, AWS Forward Deployed Engineering ",
-      "url": "https://www.amazon.jobs/en/jobs/10449376/sr-software-development-engineer-aws-forward-deployed-engineering"
-    },
     "10446498": {
       "title": "Principal Software Development Engineer - AMZ13289.8",
       "url": "https://www.amazon.jobs/en/jobs/10446498/principal-software-development-engineer-amz13289-8"
@@ -10326,10 +10322,6 @@
     "10445970": {
       "title": "Software Dev Eng II- AMZ002817",
       "url": "https://www.amazon.jobs/en/jobs/10445970/software-dev-eng-ii-amz002817"
-    },
-    "10460379": {
-      "title": "Sr Software Development Engineer, AWS Forward Deployed Engineering ",
-      "url": "https://www.amazon.jobs/en/jobs/10460379/sr-software-development-engineer-aws-forward-deployed-engineering"
     },
     "10569596": {
       "title": "Software Development Engineer, Woot!",
@@ -10630,6 +10622,14 @@
     "10427349": {
       "title": "Software Development Engineer, Leo AI Foundations",
       "url": "https://www.amazon.jobs/en/jobs/10427349/software-development-engineer-leo-ai-foundations"
+    },
+    "10412948": {
+      "title": "Software Dev Engineer, Prime Video Personalization & Discovery",
+      "url": "https://www.amazon.jobs/en/jobs/10412948/software-dev-engineer-prime-video-personalization-discovery"
+    },
+    "10412935": {
+      "title": "Software Engineer II, AWS DynamoDB",
+      "url": "https://www.amazon.jobs/en/jobs/10412935/software-engineer-ii-aws-dynamodb"
     }
   },
   "Waters Corporation": {
@@ -27537,6 +27537,26 @@
   "CBRE": {},
   "Microsoft": {},
   "Salesforce": {
+    "/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810": {
+      "title": "Listen Labs Enterprise & Strategic Account Executive",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810"
+    },
+    "/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222": {
+      "title": "Real Estate Data Insights Manager",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222"
+    },
+    "/job/California---San-Francisco/Software-Engineering-SMTS_JR357622": {
+      "title": "Software Engineering SMTS",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622"
+    },
+    "/job/California---San-Francisco/Software-Engineer-SMTS_JR373274": {
+      "title": "Software Engineer SMTS",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274"
+    },
+    "/job/Colorado---Denver/Customer-Success-Manager--Contentful_JR372393": {
+      "title": "Customer Success Manager, Contentful",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Colorado---Denver/Customer-Success-Manager--Contentful_JR372393"
+    },
     "/job/New-York---Remote/Customer-Success-Manager--Senior-Manager_JR373889": {
       "title": "Customer Success Manager, Senior Manager",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---Remote/Customer-Success-Manager--Senior-Manager_JR373889"
@@ -27560,10 +27580,6 @@
     "/job/California---San-Francisco/Senior-Corporate-Counsel--Corporate---Securities_JR373114-1": {
       "title": "Senior Corporate Counsel, Corporate & Securities",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Corporate-Counsel--Corporate---Securities_JR373114-1"
-    },
-    "/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222": {
-      "title": "REWS Data Insights Manager",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222"
     },
     "/job/Israel---Tel-Aviv/Senior-Algorithm-Engineer--Optimization-Engineering_JR373868-1": {
       "title": "Senior Algorithm Engineer, Optimization Engineering",
@@ -27612,10 +27628,6 @@
     "/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259": {
       "title": "Director, Technical Consulting - Consumer Goods",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259"
-    },
-    "/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1": {
-      "title": "Agentic Customer Success Manager/Senior Manager",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Agentic-Customer-Success-Manager-Senior-Manager_JR373330-1"
     },
     "/job/California---San-Francisco/Director--Revenue-Strategy_JR373721": {
       "title": "Director, Revenue Strategy",
@@ -27764,10 +27776,6 @@
     "/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420": {
       "title": "Cloud Account Executive",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420"
-    },
-    "/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810": {
-      "title": "Enterprise Account Executive - Listen Labs",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810"
     },
     "/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401": {
       "title": "Front-end / AI Developer, Lead",
@@ -27932,10 +27940,6 @@
     "/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846": {
       "title": "Principal Software Engineer, Infrastructure & Service Mesh",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846"
-    },
-    "/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964": {
-      "title": "Senior Software Engineer - Management Plane Engineering",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964"
     },
     "/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641": {
       "title": "Senior Member of Technical Staff: Autonomous AI Security",
@@ -30132,10 +30136,6 @@
     "/job/Australia---Sydney/Chief-Technology-Optimization-Architect_JR367694": {
       "title": "Chief Technology Strategy Architect \u2013 Enterprise AI & Data",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Chief-Technology-Optimization-Architect_JR367694"
-    },
-    "/job/California---San-Francisco/Recruiter--Futureforce-AMER--Contract-_JR362175": {
-      "title": "Recruiter, Futureforce AMER (Contract)",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Recruiter--Futureforce-AMER--Contract-_JR362175"
     },
     "/job/California---San-Francisco/Principal-Software-Engineer--Site-Reliability--Agentforce-Ops-_JR365759": {
       "title": "Principal Software Engineer, Site Reliability (AI)",
@@ -33259,13 +33259,13 @@
       "title": "Enterprise Architect, Okta Federal - TS/SCI/FSP",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7607491"
     },
-    "8501352": {
-      "title": "Executive Assistant",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501352"
-    },
     "8336985": {
       "title": "Executive Assistant",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336985"
+    },
+    "8501352": {
+      "title": "Executive Assistant",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501352"
     },
     "8474229": {
       "title": "Executive Talent Associate ",
@@ -33286,10 +33286,6 @@
     "8433252": {
       "title": "Field Enablement Manager, EMEA",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433252"
-    },
-    "8374832": {
-      "title": "Finance Manager, People and Corp Dev.",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8374832"
     },
     "7982838": {
       "title": "Finance Manager, Products & Technology",
@@ -33655,21 +33651,21 @@
       "title": "Senior SMB New Business Account Executive (East/Central)",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401324"
     },
-    "8396722": {
-      "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722"
-    },
     "8396726": {
       "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726"
     },
-    "8359949": {
-      "title": "Senior Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949"
+    "8396722": {
+      "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722"
     },
-    "8505853": {
+    "8039085": {
       "title": "Senior Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505853"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085"
+    },
+    "8401257": {
+      "title": "Senior Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257"
     },
     "8396761": {
       "title": "Senior Software Engineer",
@@ -33679,25 +33675,25 @@
       "title": "Senior Software Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716"
     },
-    "8039085": {
-      "title": "Senior Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085"
-    },
-    "8359953": {
-      "title": "Senior Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953"
-    },
     "8432329": {
       "title": "Senior Software Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329"
     },
-    "8401257": {
+    "8359949": {
       "title": "Senior Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949"
     },
     "8359921": {
       "title": "Senior Software Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921"
+    },
+    "8505853": {
+      "title": "Senior Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505853"
+    },
+    "8359953": {
+      "title": "Senior Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953"
     },
     "8203628": {
       "title": "Senior Software Engineer ",
@@ -33707,13 +33703,13 @@
       "title": "Senior Software Engineer ",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027"
     },
-    "8139694": {
-      "title": "Senior Software Engineer, Actions  (Auth0)",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694"
-    },
     "8415766": {
       "title": "Senior Software Engineer, Actions  (Auth0)",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8415766"
+    },
+    "8139694": {
+      "title": "Senior Software Engineer, Actions  (Auth0)",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694"
     },
     "8443723": {
       "title": "Senior Software Engineer - Authentication",
@@ -33767,25 +33763,25 @@
       "title": " Senior Software Engineer in Test",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7744555"
     },
-    "8143141": {
+    "8359861": {
       "title": "Senior Software Engineer in Test",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861"
     },
     "8240685": {
       "title": "Senior Software Engineer in Test",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8240685"
     },
-    "8359861": {
+    "8301847": {
       "title": "Senior Software Engineer in Test",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847"
     },
     "8359838": {
       "title": "Senior Software Engineer in Test",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359838"
     },
-    "8301847": {
+    "8143141": {
       "title": "Senior Software Engineer in Test",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141"
     },
     "8287671": {
       "title": "Senior Software Engineer in Test, Android",
@@ -33807,13 +33803,13 @@
       "title": "Senior Software Engineer (NetSuite Developer)",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8154916"
     },
-    "8243128": {
-      "title": "Senior Software Engineer, OIG",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128"
-    },
     "8264443": {
       "title": "Senior Software Engineer, OIG",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443"
+    },
+    "8243128": {
+      "title": "Senior Software Engineer, OIG",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128"
     },
     "8440097": {
       "title": "Senior Software Engineer, OIN",
@@ -33847,13 +33843,13 @@
       "title": "Senior Solutions Engineer, Okta",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236758"
     },
-    "8511390": {
-      "title": "Senior Solutions Engineer, Okta ",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390"
-    },
     "6948361": {
       "title": "Senior Solutions Engineer, Okta ",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6948361"
+    },
+    "8511390": {
+      "title": "Senior Solutions Engineer, Okta ",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8511390"
     },
     "8258366": {
       "title": "Senior Solutions Engineer, UK&I",
@@ -34011,21 +34007,21 @@
       "title": "Staff Product Security Engineer, Reviews",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8156825"
     },
-    "8458121": {
+    "8464418": {
       "title": "Staff Site Reliability Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418"
     },
     "8385706": {
       "title": "Staff Site Reliability Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385706"
     },
-    "8464418": {
-      "title": "Staff Site Reliability Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418"
-    },
     "8242975": {
       "title": "Staff Site Reliability Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975"
+    },
+    "8458121": {
+      "title": "Staff Site Reliability Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121"
     },
     "8097489": {
       "title": "Staff Site Reliability Engineer, Federal (TS/SCI)",
@@ -34047,41 +34043,9 @@
       "title": "Staff Software Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450545"
     },
-    "8384022": {
+    "8266577": {
       "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022"
-    },
-    "8385692": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692"
-    },
-    "8385710": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710"
-    },
-    "8359831": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831"
-    },
-    "8345801": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801"
-    },
-    "8147075": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075"
-    },
-    "8161278": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278"
-    },
-    "8359934": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934"
-    },
-    "8236496": {
-      "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236496"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577"
     },
     "8243997": {
       "title": "Staff Software Engineer",
@@ -34095,9 +34059,25 @@
       "title": "Staff Software Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541"
     },
-    "8266577": {
+    "8236496": {
       "title": "Staff Software Engineer",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236496"
+    },
+    "8359934": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934"
+    },
+    "8161278": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278"
+    },
+    "8345801": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801"
+    },
+    "8147075": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075"
     },
     "8487724": {
       "title": "Staff Software Engineer",
@@ -34110,6 +34090,22 @@
     "7599312": {
       "title": "Staff Software Engineer",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312"
+    },
+    "8385710": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710"
+    },
+    "8385692": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692"
+    },
+    "8384022": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022"
+    },
+    "8359831": {
+      "title": "Staff Software Engineer",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831"
     },
     "8359871": {
       "title": "Staff Software Engineer ",
@@ -34239,17 +34235,21 @@
       "title": "Strategic Account Executive",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
     },
-    "8289602": {
+    "8397952": {
       "title": "Strategic Account Executive",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289602"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397952"
     },
     "8496426": {
       "title": "Strategic Account Executive",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426"
     },
-    "8397952": {
+    "8289602": {
       "title": "Strategic Account Executive",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397952"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289602"
+    },
+    "8289582": {
+      "title": "Strategic Account Executive ",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289582"
     },
     "8287817": {
       "title": "Strategic Account Executive ",
@@ -34259,21 +34259,17 @@
       "title": "Strategic Account Executive ",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8054427"
     },
-    "8289582": {
-      "title": "Strategic Account Executive ",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289582"
-    },
     "8506507": {
       "title": "Strategic Account Executive Auth0",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8506507"
     },
-    "8331195": {
-      "title": "Strategic Account Executive, Auth0",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195"
-    },
     "8289910": {
       "title": "Strategic Account Executive, Auth0",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289910"
+    },
+    "8331195": {
+      "title": "Strategic Account Executive, Auth0",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195"
     },
     "8288022": {
       "title": "Strategic Account Executive, Auth0 ",
@@ -34310,6 +34306,10 @@
     "8351304": {
       "title": "Vice President, Global Affairs",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351304"
+    },
+    "8510216": {
+      "title": "Vice President of Canada Sales",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8510216"
     },
     "7660357": {
       "title": "Vice President of Enterprise Sales, East",
@@ -34369,17 +34369,17 @@
       "title": "Account Executive, Enterprise",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5139790007"
     },
-    "5251772007": {
+    "5251774007": {
       "title": "Account Executive, Enterprise",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5251772007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5251774007"
     },
     "5233183007": {
       "title": "Account Executive, Enterprise",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233183007"
     },
-    "5251774007": {
+    "5251772007": {
       "title": "Account Executive, Enterprise",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5251774007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5251772007"
     },
     "5324868007": {
       "title": "Account Executive - Enterprise, Chicago",
@@ -34421,13 +34421,13 @@
       "title": "Account Executive, Majors",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5197821007"
     },
-    "5276814007": {
-      "title": "Account Executive, Majors (Finance)",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5276814007"
-    },
     "5159496007": {
       "title": "Account Executive, Majors (Finance)",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5159496007"
+    },
+    "5276814007": {
+      "title": "Account Executive, Majors (Finance)",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5276814007"
     },
     "5216531007": {
       "title": "Account Executive, Majors (\u88fd\u9020\u696d)",
@@ -34477,13 +34477,13 @@
       "title": "Commercial Account Executive",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5301465007"
     },
-    "5296727007": {
-      "title": "Commercial Account Executive ",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5296727007"
-    },
     "5217011007": {
       "title": "Commercial Account Executive ",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5217011007"
+    },
+    "5296727007": {
+      "title": "Commercial Account Executive ",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5296727007"
     },
     "5296725007": {
       "title": "Commercial Account Executive - Berlin",
@@ -34605,10 +34605,6 @@
       "title": "Principal DevOps Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298621007"
     },
-    "5179034007": {
-      "title": "Principal Field Product Manager",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5179034007"
-    },
     "5267225007": {
       "title": "Principal Machine Learning Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007"
@@ -34645,13 +34641,21 @@
       "title": "Principal Sales Engineer - France",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5301032007"
     },
-    "5292785007": {
-      "title": "Principal Security & Privacy Compliance Architect",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292785007"
-    },
     "5277461007": {
       "title": "Principal Site Reliability Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5277461007"
+    },
+    "5279083007": {
+      "title": "Principal Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279083007"
+    },
+    "5279081007": {
+      "title": "Principal Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279081007"
+    },
+    "5208419007": {
+      "title": "Principal Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208419007"
     },
     "5290009007": {
       "title": "Principal Software Development Engineer",
@@ -34661,21 +34665,9 @@
       "title": "Principal Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007"
     },
-    "5279081007": {
-      "title": "Principal Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279081007"
-    },
     "5254098007": {
       "title": "Principal Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5254098007"
-    },
-    "5279083007": {
-      "title": "Principal Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279083007"
-    },
-    "5208419007": {
-      "title": "Principal Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208419007"
     },
     "5233066007": {
       "title": "Principal Software Development Engineer - Agentic Systems",
@@ -34721,17 +34713,13 @@
       "title": "Principal Speciality Sales Engineer - UK",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5304057007"
     },
-    "5234216007": {
+    "5239534007": {
       "title": "Principal Technical Marketing Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5234216007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239534007"
     },
     "5250706007": {
       "title": "Principal Technical Marketing Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5250706007"
-    },
-    "5239534007": {
-      "title": "Principal Technical Marketing Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239534007"
     },
     "5291936007": {
       "title": "Principal Technical Program Manager",
@@ -34805,13 +34793,13 @@
       "title": "Renewals Account Manager",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5284098007"
     },
-    "5189009007": {
-      "title": "Sales Account Executive 2 - Enterprise",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5189009007"
-    },
     "5301030007": {
       "title": "Sales Account Executive 2 - Enterprise",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5301030007"
+    },
+    "5189009007": {
+      "title": "Sales Account Executive 2 - Enterprise",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5189009007"
     },
     "5330420007": {
       "title": "Sales Account Executive 3 - Majors",
@@ -34821,13 +34809,13 @@
       "title": "Sales Account Executive - Enterprise",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290470007"
     },
-    "5339172007": {
-      "title": "Sales Account Executive - Enterprise",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339172007"
-    },
     "5291487007": {
       "title": "Sales Account Executive - Enterprise",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291487007"
+    },
+    "5339172007": {
+      "title": "Sales Account Executive - Enterprise",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339172007"
     },
     "4656399007": {
       "title": "Sales Account Executive - Enterprise ",
@@ -34845,17 +34833,17 @@
       "title": "Sales Account Executive - Majors",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5329200007"
     },
-    "5324872007": {
+    "5316686007": {
       "title": "Sales Account Executive - Majors",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324872007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316686007"
     },
     "4662814007": {
       "title": "Sales Account Executive - Majors",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/4662814007"
     },
-    "5316686007": {
+    "5324872007": {
       "title": "Sales Account Executive - Majors",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316686007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324872007"
     },
     "5315920007": {
       "title": "Sales Account Executive, Major UK",
@@ -34893,9 +34881,9 @@
       "title": "Security-Compliance Program Manager ",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239089007"
     },
-    "5239707007": {
-      "title": " Security Compliance Specialist ",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239707007"
+    "5148032007": {
+      "title": "Senior Director, CTO/CIO Healthcare West",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5148032007"
     },
     "4964557007": {
       "title": "Senior Director, Product Management",
@@ -34913,13 +34901,13 @@
       "title": "Senior Executive Assistant (Administration Manager)",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5315918007"
     },
-    "5330871007": {
-      "title": "Senior Financial Representative, Order Processing",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5330871007"
-    },
     "5330869007": {
       "title": "Senior Financial Representative, Order Processing",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5330869007"
+    },
+    "5330871007": {
+      "title": "Senior Financial Representative, Order Processing",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5330871007"
     },
     "5239109007": {
       "title": "Senior Focal Support Engineer",
@@ -34985,13 +34973,13 @@
       "title": "Senior Professional Services Consultant",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5260490007"
     },
-    "5307233007": {
-      "title": "Senior Professional Services Consultant",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5307233007"
-    },
     "5310678007": {
       "title": "Senior Professional Services Consultant",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5310678007"
+    },
+    "5307233007": {
+      "title": "Senior Professional Services Consultant",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5307233007"
     },
     "5307229007": {
       "title": "Senior Professional Services Consultant",
@@ -35057,17 +35045,17 @@
       "title": "Senior Sales Engineer - Germany",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5193808007"
     },
-    "5119847007": {
+    "5156071007": {
       "title": "Senior Sales Engineer - Major",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5119847007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5156071007"
     },
     "5156084007": {
       "title": "Senior Sales Engineer - Major",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5156084007"
     },
-    "5156071007": {
+    "5119847007": {
       "title": "Senior Sales Engineer - Major",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5156071007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5119847007"
     },
     "5198876007": {
       "title": "Senior Sales Engineer, Majors - Central (Chicago)",
@@ -35097,13 +35085,13 @@
       "title": "Senior Sales Engineer, SLED - Texas",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5301401007"
     },
-    "5233794007": {
-      "title": "Senior Sales Engineer - UK",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233794007"
-    },
     "5252809007": {
       "title": "Senior Sales Engineer - UK",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5252809007"
+    },
+    "5233794007": {
+      "title": "Senior Sales Engineer - UK",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233794007"
     },
     "5159502007": {
       "title": "Senior Sales Engineer - Utility and Auto",
@@ -35265,57 +35253,57 @@
       "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5252248007"
     },
-    "5128580007": {
-      "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5128580007"
-    },
     "5327400007": {
       "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327400007"
+    },
+    "5128580007": {
+      "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5128580007"
     },
     "5318468007": {
       "title": "Sr. Staff Site Reliability Engineer (SRE / Dev-Python)",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5318468007"
     },
-    "5339180007": {
-      "title": "Sr. Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339180007"
-    },
-    "5271584007": {
-      "title": "Sr. Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271584007"
-    },
-    "5298611007": {
-      "title": "Sr. Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298611007"
-    },
     "5271588007": {
       "title": "Sr. Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271588007"
-    },
-    "5287169007": {
-      "title": "Sr. Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287169007"
-    },
-    "5283503007": {
-      "title": "Sr. Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283503007"
     },
     "5212682007": {
       "title": "Sr. Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212682007"
     },
-    "5253925007": {
+    "5271584007": {
       "title": "Sr. Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253925007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271584007"
+    },
+    "5283503007": {
+      "title": "Sr. Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283503007"
     },
     "5253941007": {
       "title": "Sr. Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253941007"
     },
+    "5287169007": {
+      "title": "Sr. Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287169007"
+    },
     "5316748007": {
       "title": "Sr. Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316748007"
+    },
+    "5339180007": {
+      "title": "Sr. Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339180007"
+    },
+    "5253925007": {
+      "title": "Sr. Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253925007"
+    },
+    "5298611007": {
+      "title": "Sr. Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298611007"
     },
     "5316746007": {
       "title": "Sr. Staff Software Development Engineer",
@@ -35357,17 +35345,17 @@
       "title": "Sr. Staff Threat Hunter",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5310617007"
     },
-    "5304651007": {
+    "5316968007": {
       "title": "Sr. Threat Researcher",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5304651007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316968007"
     },
     "5266829007": {
       "title": "Sr. Threat Researcher",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266829007"
     },
-    "5316968007": {
+    "5304651007": {
       "title": "Sr. Threat Researcher",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316968007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5304651007"
     },
     "5324078007": {
       "title": "Staff Analyst, Business Operations",
@@ -35409,10 +35397,6 @@
       "title": " Staff Program Manager \u2013 Product Operations & NPI",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5250694007"
     },
-    "5263590007": {
-      "title": "Staff Security Engineer (Identity & Access Systems)",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263590007"
-    },
     "5267720007": {
       "title": "Staff Security Researcher, Exposure Management",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267720007"
@@ -35420,14 +35404,6 @@
     "5029669007": {
       "title": "Staff Site Reliability Engineer (Production Engineer)- Federal",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5029669007"
-    },
-    "5267318007": {
-      "title": "Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267318007"
-    },
-    "5314188007": {
-      "title": "Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314188007"
     },
     "5270973007": {
       "title": "Staff Software Development Engineer",
@@ -35437,25 +35413,33 @@
       "title": "Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5315118007"
     },
+    "5314188007": {
+      "title": "Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314188007"
+    },
     "5279066007": {
       "title": "Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279066007"
-    },
-    "5279068007": {
-      "title": "Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279068007"
-    },
-    "5249661007": {
-      "title": "Staff Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5249661007"
     },
     "5208398007": {
       "title": "Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208398007"
     },
+    "5279068007": {
+      "title": "Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279068007"
+    },
+    "5267318007": {
+      "title": "Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267318007"
+    },
     "5242488007": {
       "title": "Staff Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242488007"
+    },
+    "5249661007": {
+      "title": "Staff Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5249661007"
     },
     "5295956007": {
       "title": "Staff Software Development Engineer (Backend Dev - C/C++)",
@@ -35477,13 +35461,13 @@
       "title": "Staff Software Development Engineer - Golang/Python + Networking",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208411007"
     },
-    "5242482007": {
-      "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007"
-    },
     "5242480007": {
       "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007"
+    },
+    "5242482007": {
+      "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007"
     },
     "5113112007": {
       "title": "Staff Software Engineer- Go/Java (Service Platform & Orchestration)",
@@ -35636,13 +35620,13 @@
       "title": "Manager, Software Engineering",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8417806"
     },
-    "8125581": {
-      "title": "New Business Account Executive",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8125581"
-    },
     "8476045": {
       "title": "New Business Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8476045"
+    },
+    "8125581": {
+      "title": "New Business Account Executive",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8125581"
     },
     "6372770": {
       "title": "New Business Account Executive ",
@@ -35676,13 +35660,13 @@
       "title": "Personalized Support Manager",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8366792"
     },
-    "8485441": {
-      "title": "Presales Architect",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
-    },
     "8405801": {
       "title": "Presales Architect",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801"
+    },
+    "8485441": {
+      "title": "Presales Architect",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8485441"
     },
     "8064090": {
       "title": "Presales Engineer",
@@ -35760,13 +35744,13 @@
       "title": "Senior Financial Manager, Partnerships",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8256114"
     },
-    "8256912": {
-      "title": "Senior Internal Auditor",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8256912"
-    },
     "8256427": {
       "title": "Senior Internal Auditor",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8256427"
+    },
+    "8256912": {
+      "title": "Senior Internal Auditor",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8256912"
     },
     "8213826": {
       "title": "Senior Manager, Customer Success",
@@ -35932,6 +35916,10 @@
       "title": "Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8511690"
     },
+    "8494639": {
+      "title": "Strategic Account Executive",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494639"
+    },
     "8411656": {
       "title": "Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8411656"
@@ -35939,10 +35927,6 @@
     "8330326": {
       "title": "Strategic Account Executive",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8330326"
-    },
-    "8494639": {
-      "title": "Strategic Account Executive",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494639"
     },
     "8405815": {
       "title": "Strategic Account Executive 3 (Central EMEA)",
@@ -35976,21 +35960,21 @@
       "title": "Technical Support engineer 2",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8469228"
     },
-    "8486142": {
-      "title": "Technical Support Engineer 2",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
-    },
-    "8028473": {
-      "title": "Technical Support Engineer 2",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473"
-    },
     "8414242": {
       "title": "Technical Support Engineer 2",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242"
     },
+    "8486142": {
+      "title": "Technical Support Engineer 2",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
+    },
     "8473209": {
       "title": "Technical Support Engineer 2",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209"
+    },
+    "8028473": {
+      "title": "Technical Support Engineer 2",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473"
     },
     "8435213": {
       "title": "Technical Support Engineer 2",
@@ -36066,13 +36050,13 @@
       "title": "Account Executive- Enterprise Grower",
       "url": "https://stripe.com/jobs/search?gh_jid=8319488"
     },
-    "7993151": {
-      "title": "Account Executive, Enterprise (Grower)",
-      "url": "https://stripe.com/jobs/search?gh_jid=7993151"
-    },
     "8470912": {
       "title": "Account Executive, Enterprise (Grower)",
       "url": "https://stripe.com/jobs/search?gh_jid=8470912"
+    },
+    "7993151": {
+      "title": "Account Executive, Enterprise (Grower)",
+      "url": "https://stripe.com/jobs/search?gh_jid=7993151"
     },
     "8431967": {
       "title": "Account Executive, Enterprise (Grower) ",
@@ -36082,13 +36066,13 @@
       "title": "Account Executive - Enterprise Grower (DACH Market) ",
       "url": "https://stripe.com/jobs/search?gh_jid=8288561"
     },
-    "8110261": {
-      "title": "Account Executive, Enterprise - Hunter",
-      "url": "https://stripe.com/jobs/search?gh_jid=8110261"
-    },
     "7930343": {
       "title": "Account Executive, Enterprise - Hunter",
       "url": "https://stripe.com/jobs/search?gh_jid=7930343"
+    },
+    "8110261": {
+      "title": "Account Executive, Enterprise - Hunter",
+      "url": "https://stripe.com/jobs/search?gh_jid=8110261"
     },
     "7825578": {
       "title": "Account Executive, Enterprise Hunter (DACH Market)  ",
@@ -36246,13 +36230,13 @@
       "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
       "url": "https://stripe.com/jobs/search?gh_jid=8412983"
     },
-    "8271657": {
-      "title": "Account Executive Product - Fraud & Risk ",
-      "url": "https://stripe.com/jobs/search?gh_jid=8271657"
-    },
     "8181024": {
       "title": "Account Executive Product - Fraud & Risk ",
       "url": "https://stripe.com/jobs/search?gh_jid=8181024"
+    },
+    "8271657": {
+      "title": "Account Executive Product - Fraud & Risk ",
+      "url": "https://stripe.com/jobs/search?gh_jid=8271657"
     },
     "8355353": {
       "title": "Account Executive Product, Fraud & Risk (AUNZ)",
@@ -36450,6 +36434,10 @@
       "title": "Account Executive, UK Commercial Hunter",
       "url": "https://stripe.com/jobs/search?gh_jid=8130729"
     },
+    "8267839": {
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267839"
+    },
     "8304841": {
       "title": "Account Executive, Velocity Platforms (Hunter)",
       "url": "https://stripe.com/jobs/search?gh_jid=8304841"
@@ -36457,10 +36445,6 @@
     "8304836": {
       "title": "Account Executive, Velocity Platforms (Hunter)",
       "url": "https://stripe.com/jobs/search?gh_jid=8304836"
-    },
-    "8267839": {
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267839"
     },
     "8267841": {
       "title": "Account Executive, Velocity Platforms (Hunter)",
@@ -36482,13 +36466,13 @@
       "title": "Administrative Business Partner, Office of the President",
       "url": "https://stripe.com/jobs/search?gh_jid=8209639"
     },
-    "8435332": {
-      "title": "Administrative Coordinator",
-      "url": "https://stripe.com/jobs/search?gh_jid=8435332"
-    },
     "8442867": {
       "title": "Administrative Coordinator",
       "url": "https://stripe.com/jobs/search?gh_jid=8442867"
+    },
+    "8435332": {
+      "title": "Administrative Coordinator",
+      "url": "https://stripe.com/jobs/search?gh_jid=8435332"
     },
     "8144196": {
       "title": "AI Engineer",
@@ -36546,13 +36530,13 @@
       "title": "Backend Engineer, Datalake",
       "url": "https://stripe.com/jobs/search?gh_jid=8318745"
     },
-    "7292520": {
-      "title": "Backend Engineer, Developer & End-user Experience Platform",
-      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
-    },
     "7476555": {
       "title": "Backend Engineer, Developer & End-user Experience Platform",
       "url": "https://stripe.com/jobs/search?gh_jid=7476555"
+    },
+    "7292520": {
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
     },
     "8353516": {
       "title": "Backend Engineer, Internationalisation",
@@ -36670,6 +36654,10 @@
       "title": "Crypto Product Accounting ",
       "url": "https://stripe.com/jobs/search?gh_jid=7774312"
     },
+    "8352148": {
+      "title": "Customer Success Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8352148"
+    },
     "8465140": {
       "title": "Customer Success Manager",
       "url": "https://stripe.com/jobs/search?gh_jid=8465140"
@@ -36677,10 +36665,6 @@
     "6558993": {
       "title": "Customer Success Manager",
       "url": "https://stripe.com/jobs/search?gh_jid=6558993"
-    },
-    "8352148": {
-      "title": "Customer Success Manager",
-      "url": "https://stripe.com/jobs/search?gh_jid=8352148"
     },
     "8170772": {
       "title": "Customer Success Manager ",
@@ -36694,13 +36678,13 @@
       "title": "Customer Success Manager, Enterprise",
       "url": "https://stripe.com/jobs/search?gh_jid=8178692"
     },
-    "8469387": {
-      "title": "Customer Success Manager (French-speaking)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8469387"
-    },
     "8469389": {
       "title": "Customer Success Manager (French-speaking)",
       "url": "https://stripe.com/jobs/search?gh_jid=8469389"
+    },
+    "8469387": {
+      "title": "Customer Success Manager (French-speaking)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469387"
     },
     "8501550": {
       "title": "Customer Success Manager, Issuing ",
@@ -36710,25 +36694,25 @@
       "title": "Customer Success Manager (Korea Market)",
       "url": "https://stripe.com/jobs/search?gh_jid=8355374"
     },
-    "8052814": {
-      "title": "Customer Success Manager, Revenue Suite",
-      "url": "https://stripe.com/jobs/search?gh_jid=8052814"
-    },
     "8237366": {
       "title": "Customer Success Manager, Revenue Suite",
       "url": "https://stripe.com/jobs/search?gh_jid=8237366"
+    },
+    "8052814": {
+      "title": "Customer Success Manager, Revenue Suite",
+      "url": "https://stripe.com/jobs/search?gh_jid=8052814"
     },
     "8275558": {
       "title": "Customer Support Specialist, Clerky",
       "url": "https://stripe.com/jobs/search?gh_jid=8275558"
     },
-    "5416444": {
-      "title": "Data Analyst",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444"
-    },
     "5601881": {
       "title": "Data Analyst",
       "url": "https://stripe.com/jobs/search?gh_jid=5601881"
+    },
+    "5416444": {
+      "title": "Data Analyst",
+      "url": "https://stripe.com/jobs/search?gh_jid=5416444"
     },
     "8352145": {
       "title": "Data Insights Specialist",
@@ -36746,13 +36730,13 @@
       "title": "Deal and Contract Operations Specialist",
       "url": "https://stripe.com/jobs/search?gh_jid=8486680"
     },
-    "7998031": {
-      "title": "Deal Pricing",
-      "url": "https://stripe.com/jobs/search?gh_jid=7998031"
-    },
     "8387820": {
       "title": "Deal Pricing",
       "url": "https://stripe.com/jobs/search?gh_jid=8387820"
+    },
+    "7998031": {
+      "title": "Deal Pricing",
+      "url": "https://stripe.com/jobs/search?gh_jid=7998031"
     },
     "8397983": {
       "title": "Deal Pricing Lead",
@@ -36770,6 +36754,10 @@
       "title": "Deal Pricing Strategist, APAC",
       "url": "https://stripe.com/jobs/search?gh_jid=7960875"
     },
+    "7958150": {
+      "title": "Deal Strategist",
+      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
+    },
     "8396168": {
       "title": "Deal Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8396168"
@@ -36777,10 +36765,6 @@
     "8473601": {
       "title": "Deal Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8473601"
-    },
-    "7958150": {
-      "title": "Deal Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
     },
     "8336062": {
       "title": "Deal Strategist, APAC",
@@ -37046,13 +37030,13 @@
       "title": "Fraud Operations Team Lead",
       "url": "https://stripe.com/jobs/search?gh_jid=7685460"
     },
-    "8195058": {
-      "title": "Fraud Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=8195058"
-    },
     "8477968": {
       "title": "Fraud Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8477968"
+    },
+    "8195058": {
+      "title": "Fraud Strategist",
+      "url": "https://stripe.com/jobs/search?gh_jid=8195058"
     },
     "8353949": {
       "title": "Frontend Engineer, Link",
@@ -37338,13 +37322,13 @@
       "title": "Integration Reliability Engineer, Technical Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8360332"
     },
-    "8186445": {
-      "title": "Integration Reliability Engineer, Technical Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8186445"
-    },
     "8282171": {
       "title": "Integration Reliability Engineer, Technical Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8282171"
+    },
+    "8186445": {
+      "title": "Integration Reliability Engineer, Technical Operations",
+      "url": "https://stripe.com/jobs/search?gh_jid=8186445"
     },
     "8205278": {
       "title": "Internal Audit - Operational Audit Lead, EMEA",
@@ -37446,13 +37430,13 @@
       "title": "Manager, Recruiting and Interviewing Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8438345"
     },
-    "7896538": {
-      "title": "Manager, Sales Development",
-      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
-    },
     "8350106": {
       "title": "Manager, Sales Development",
       "url": "https://stripe.com/jobs/search?gh_jid=8350106"
+    },
+    "7896538": {
+      "title": "Manager, Sales Development",
+      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
     },
     "8370799": {
       "title": "Manager, Sales Development (Japan)",
@@ -37514,13 +37498,13 @@
       "title": "Market Researcher, Pricing Strategy",
       "url": "https://stripe.com/jobs/search?gh_jid=8461052"
     },
-    "8333074": {
-      "title": "Master's Machine Learning Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333074"
-    },
     "8333122": {
       "title": "Master's Machine Learning Engineer, Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+    },
+    "8333074": {
+      "title": "Master's Machine Learning Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8333074"
     },
     "8022713": {
       "title": "ML Engineer Manager, AI Conversation Platform",
@@ -37622,10 +37606,6 @@
       "title": "Partner Development Manager, Strategic Payment Partnerships",
       "url": "https://stripe.com/jobs/search?gh_jid=8275513"
     },
-    "8257500": {
-      "title": "Partner Marketing Leader, Alliances & Channel",
-      "url": "https://stripe.com/jobs/search?gh_jid=8257500"
-    },
     "8465131": {
       "title": "Partner Solutions Architect",
       "url": "https://stripe.com/jobs/search?gh_jid=8465131"
@@ -37646,13 +37626,13 @@
       "title": "Payments Fraud Investigator",
       "url": "https://stripe.com/jobs/search?gh_jid=8486948"
     },
-    "8405746": {
-      "title": "Payments Performance Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=8405746"
-    },
     "8405752": {
       "title": "Payments Performance Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8405752"
+    },
+    "8405746": {
+      "title": "Payments Performance Strategist",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405746"
     },
     "8374754": {
       "title": "Payments Performance Strategist, Fraud ",
@@ -37662,13 +37642,13 @@
       "title": "Payments Performance Strategist, LATAM",
       "url": "https://stripe.com/jobs/search?gh_jid=8155386"
     },
-    "8439340": {
-      "title": "People Consultant",
-      "url": "https://stripe.com/jobs/search?gh_jid=8439340"
-    },
     "7866374": {
       "title": "People Consultant",
       "url": "https://stripe.com/jobs/search?gh_jid=7866374"
+    },
+    "8439340": {
+      "title": "People Consultant",
+      "url": "https://stripe.com/jobs/search?gh_jid=8439340"
     },
     "8227572": {
       "title": "People Operations Systems Administrator",
@@ -37734,13 +37714,13 @@
       "title": "Product Designer, Internal Tools",
       "url": "https://stripe.com/jobs/search?gh_jid=7954207"
     },
-    "8448104": {
-      "title": "Product Designer, Revenue",
-      "url": "https://stripe.com/jobs/search?gh_jid=8448104"
-    },
     "8485545": {
       "title": "Product Designer, Revenue",
       "url": "https://stripe.com/jobs/search?gh_jid=8485545"
+    },
+    "8448104": {
+      "title": "Product Designer, Revenue",
+      "url": "https://stripe.com/jobs/search?gh_jid=8448104"
     },
     "8282390": {
       "title": "Product Designer, Terminal",
@@ -38150,13 +38130,13 @@
       "title": "Scale Partner Marketing Lead",
       "url": "https://stripe.com/jobs/search?gh_jid=8175627"
     },
-    "8288879": {
-      "title": "SDC Recruiter",
-      "url": "https://stripe.com/jobs/search?gh_jid=8288879"
-    },
     "8237526": {
       "title": "SDC Recruiter",
       "url": "https://stripe.com/jobs/search?gh_jid=8237526"
+    },
+    "8288879": {
+      "title": "SDC Recruiter",
+      "url": "https://stripe.com/jobs/search?gh_jid=8288879"
     },
     "8318719": {
       "title": "Second-Line Manager, Enterprise Sales",
@@ -38270,13 +38250,13 @@
       "title": "Software Engineer, Intern ",
       "url": "https://stripe.com/jobs/search?gh_jid=8130807"
     },
-    "8128745": {
-      "title": "Software Engineer, Intern (Summer)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8128745"
-    },
     "8130805": {
       "title": "Software Engineer, Intern (Summer)",
       "url": "https://stripe.com/jobs/search?gh_jid=8130805"
+    },
+    "8128745": {
+      "title": "Software Engineer, Intern (Summer)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128745"
     },
     "8097801": {
       "title": "Software Engineer, Intern (Summer or Winter)",
@@ -38290,6 +38270,14 @@
       "title": "Software Engineer, Money Movement ",
       "url": "https://stripe.com/jobs/search?gh_jid=7208537"
     },
+    "8202299": {
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8202299"
+    },
+    "8130922": {
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130922"
+    },
     "8130881": {
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8130881"
@@ -38298,17 +38286,9 @@
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8128744"
     },
-    "8130922": {
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130922"
-    },
     "8157838": {
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8157838"
-    },
-    "8202299": {
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8202299"
     },
     "8130927": {
       "title": "Software Engineer, New Grad - Frontend",
@@ -38362,13 +38342,13 @@
       "title": "Solutions Architect (ANZ) ",
       "url": "https://stripe.com/jobs/search?gh_jid=8325009"
     },
-    "8477562": {
-      "title": "Solutions Architect, Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=8477562"
-    },
     "8477560": {
       "title": "Solutions Architect, Canada",
       "url": "https://stripe.com/jobs/search?gh_jid=8477560"
+    },
+    "8477562": {
+      "title": "Solutions Architect, Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477562"
     },
     "8486944": {
       "title": "Solutions Architect  (China Market)",
@@ -38626,25 +38606,25 @@
       "title": "Staff Program Manager, Security Business Enablement",
       "url": "https://stripe.com/jobs/search?gh_jid=8488861"
     },
-    "8356917": {
-      "title": "Staff Security Engineer, Abuse Control",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356917"
-    },
-    "8211180": {
-      "title": "Staff Security Engineer, Abuse Control",
-      "url": "https://stripe.com/jobs/search?gh_jid=8211180"
-    },
     "8356916": {
       "title": "Staff Security Engineer, Abuse Control",
       "url": "https://stripe.com/jobs/search?gh_jid=8356916"
+    },
+    "8356912": {
+      "title": "Staff Security Engineer, Abuse Control",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356912"
     },
     "8174963": {
       "title": "Staff Security Engineer, Abuse Control",
       "url": "https://stripe.com/jobs/search?gh_jid=8174963"
     },
-    "8356912": {
+    "8211180": {
       "title": "Staff Security Engineer, Abuse Control",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356912"
+      "url": "https://stripe.com/jobs/search?gh_jid=8211180"
+    },
+    "8356917": {
+      "title": "Staff Security Engineer, Abuse Control",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356917"
     },
     "8417797": {
       "title": "Staff Software Engineer, Batch Compute",
@@ -38762,13 +38742,13 @@
       "title": "Team Lead (Risk Operations) ",
       "url": "https://stripe.com/jobs/search?gh_jid=8236540"
     },
-    "8160699": {
-      "title": "Technical Account Manager",
-      "url": "https://stripe.com/jobs/search?gh_jid=8160699"
-    },
     "8384777": {
       "title": "Technical Account Manager",
       "url": "https://stripe.com/jobs/search?gh_jid=8384777"
+    },
+    "8160699": {
+      "title": "Technical Account Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8160699"
     },
     "8324988": {
       "title": "Technical Account Manager ",
@@ -38834,13 +38814,13 @@
       "title": "Technical Solutions Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=8368656"
     },
-    "7917880": {
-      "title": "Technical Solutions Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=7917880"
-    },
     "7919030": {
       "title": "Technical Solutions Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=7919030"
+    },
+    "7917880": {
+      "title": "Technical Solutions Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=7917880"
     },
     "7377101": {
       "title": "Technical Solutions Engineer",
