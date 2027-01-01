@@ -2635,10 +2635,6 @@
       "title": "Software Dev Engineer II - AMZ10593785",
       "url": "https://www.amazon.jobs/en/jobs/10640257/software-dev-engineer-ii-amz10593785"
     },
-    "10640266": {
-      "title": "Software Development Engineer II - Amazon MSK, Managed Streaming Kafka (MSK)",
-      "url": "https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk"
-    },
     "10640393": {
       "title": "Sr. Software Development Engineer, Leo Autopilot",
       "url": "https://www.amazon.jobs/en/jobs/10640393/sr-software-development-engineer-leo-autopilot"
@@ -2866,6 +2862,10 @@
     "10634491": {
       "title": "Full Stack Software Engineer, AWS Data Center Engineering",
       "url": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering"
+    },
+    "10635424": {
+      "title": "Software Development Engineer, Textract Engineering",
+      "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering"
     },
     "10633738": {
       "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
@@ -6582,10 +6582,6 @@
     "10604230": {
       "title": "Senior Software Development Engineer, RCS GTO",
       "url": "https://www.amazon.jobs/en/jobs/10604230/senior-software-development-engineer-rcs-gto"
-    },
-    "10594846": {
-      "title": "Software Development Engineer, Infrastructure Security",
-      "url": "https://www.amazon.jobs/en/jobs/10594846/software-development-engineer-infrastructure-security"
     },
     "10591742": {
       "title": "Senior Software Development Engineer, Robot Platform Security, Fauna",
@@ -10630,6 +10626,10 @@
     "10412935": {
       "title": "Software Engineer II, AWS DynamoDB",
       "url": "https://www.amazon.jobs/en/jobs/10412935/software-engineer-ii-aws-dynamodb"
+    },
+    "10426333": {
+      "title": "Software Development Engineer II, Managed Operations (MO)",
+      "url": "https://www.amazon.jobs/en/jobs/10426333/software-development-engineer-ii-managed-operations-mo"
     }
   },
   "Waters Corporation": {
@@ -35930,13 +35930,13 @@
       "title": "Account Executive- Enterprise Grower",
       "url": "https://stripe.com/jobs/search?gh_jid=8319488"
     },
-    "7993151": {
-      "title": "Account Executive, Enterprise (Grower)",
-      "url": "https://stripe.com/jobs/search?gh_jid=7993151"
-    },
     "8470912": {
       "title": "Account Executive, Enterprise (Grower)",
       "url": "https://stripe.com/jobs/search?gh_jid=8470912"
+    },
+    "7993151": {
+      "title": "Account Executive, Enterprise (Grower)",
+      "url": "https://stripe.com/jobs/search?gh_jid=7993151"
     },
     "8431967": {
       "title": "Account Executive, Enterprise (Grower) ",
@@ -35946,13 +35946,13 @@
       "title": "Account Executive - Enterprise Grower (DACH Market) ",
       "url": "https://stripe.com/jobs/search?gh_jid=8288561"
     },
-    "8110261": {
-      "title": "Account Executive, Enterprise - Hunter",
-      "url": "https://stripe.com/jobs/search?gh_jid=8110261"
-    },
     "7930343": {
       "title": "Account Executive, Enterprise - Hunter",
       "url": "https://stripe.com/jobs/search?gh_jid=7930343"
+    },
+    "8110261": {
+      "title": "Account Executive, Enterprise - Hunter",
+      "url": "https://stripe.com/jobs/search?gh_jid=8110261"
     },
     "7825578": {
       "title": "Account Executive, Enterprise Hunter (DACH Market)  ",
@@ -36410,13 +36410,13 @@
       "title": "Backend Engineer, Datalake",
       "url": "https://stripe.com/jobs/search?gh_jid=8318745"
     },
-    "7292520": {
-      "title": "Backend Engineer, Developer & End-user Experience Platform",
-      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
-    },
     "7476555": {
       "title": "Backend Engineer, Developer & End-user Experience Platform",
       "url": "https://stripe.com/jobs/search?gh_jid=7476555"
+    },
+    "7292520": {
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
     },
     "8353516": {
       "title": "Backend Engineer, Internationalisation",
@@ -36534,13 +36534,13 @@
       "title": "Crypto Product Accounting ",
       "url": "https://stripe.com/jobs/search?gh_jid=7774312"
     },
-    "8465140": {
-      "title": "Customer Success Manager",
-      "url": "https://stripe.com/jobs/search?gh_jid=8465140"
-    },
     "6558993": {
       "title": "Customer Success Manager",
       "url": "https://stripe.com/jobs/search?gh_jid=6558993"
+    },
+    "8465140": {
+      "title": "Customer Success Manager",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465140"
     },
     "8352148": {
       "title": "Customer Success Manager",
@@ -36558,13 +36558,13 @@
       "title": "Customer Success Manager, Enterprise",
       "url": "https://stripe.com/jobs/search?gh_jid=8178692"
     },
-    "8469387": {
-      "title": "Customer Success Manager (French-speaking)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8469387"
-    },
     "8469389": {
       "title": "Customer Success Manager (French-speaking)",
       "url": "https://stripe.com/jobs/search?gh_jid=8469389"
+    },
+    "8469387": {
+      "title": "Customer Success Manager (French-speaking)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469387"
     },
     "8501550": {
       "title": "Customer Success Manager, Issuing ",
@@ -36574,25 +36574,21 @@
       "title": "Customer Success Manager (Korea Market)",
       "url": "https://stripe.com/jobs/search?gh_jid=8355374"
     },
-    "8052814": {
-      "title": "Customer Success Manager, Revenue Suite",
-      "url": "https://stripe.com/jobs/search?gh_jid=8052814"
-    },
     "8237366": {
       "title": "Customer Success Manager, Revenue Suite",
       "url": "https://stripe.com/jobs/search?gh_jid=8237366"
     },
-    "8275558": {
-      "title": "Customer Support Specialist, Clerky",
-      "url": "https://stripe.com/jobs/search?gh_jid=8275558"
-    },
-    "5416444": {
-      "title": "Data Analyst",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444"
+    "8052814": {
+      "title": "Customer Success Manager, Revenue Suite",
+      "url": "https://stripe.com/jobs/search?gh_jid=8052814"
     },
     "5601881": {
       "title": "Data Analyst",
       "url": "https://stripe.com/jobs/search?gh_jid=5601881"
+    },
+    "5416444": {
+      "title": "Data Analyst",
+      "url": "https://stripe.com/jobs/search?gh_jid=5416444"
     },
     "8352145": {
       "title": "Data Insights Specialist",
@@ -36634,17 +36630,17 @@
       "title": "Deal Pricing Strategist, APAC",
       "url": "https://stripe.com/jobs/search?gh_jid=7960875"
     },
-    "8396168": {
+    "7958150": {
       "title": "Deal Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=8396168"
+      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
     },
     "8473601": {
       "title": "Deal Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8473601"
     },
-    "7958150": {
+    "8396168": {
       "title": "Deal Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
+      "url": "https://stripe.com/jobs/search?gh_jid=8396168"
     },
     "8336062": {
       "title": "Deal Strategist, APAC",
@@ -36770,13 +36766,13 @@
       "title": "Engineering Manager, Terminal Enterprise Features",
       "url": "https://stripe.com/jobs/search?gh_jid=8311735"
     },
-    "8330789": {
-      "title": "Enterprise Account Executive - Grower",
-      "url": "https://stripe.com/jobs/search?gh_jid=8330789"
-    },
     "8336023": {
       "title": "Enterprise Account Executive - Grower",
       "url": "https://stripe.com/jobs/search?gh_jid=8336023"
+    },
+    "8330789": {
+      "title": "Enterprise Account Executive - Grower",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330789"
     },
     "8284968": {
       "title": "Enterprise Account Executive (Grower) - German Speaking",
@@ -36906,13 +36902,13 @@
       "title": "Fraud Operations Team Lead",
       "url": "https://stripe.com/jobs/search?gh_jid=7685460"
     },
-    "8477968": {
-      "title": "Fraud Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=8477968"
-    },
     "8195058": {
       "title": "Fraud Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8195058"
+    },
+    "8477968": {
+      "title": "Fraud Strategist",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477968"
     },
     "8353949": {
       "title": "Frontend Engineer, Link",
@@ -37150,13 +37146,13 @@
       "title": " Integration Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=8337955"
     },
-    "8203966": {
-      "title": "Integration Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=8203966"
-    },
     "8267102": {
       "title": "Integration Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=8267102"
+    },
+    "8203966": {
+      "title": "Integration Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203966"
     },
     "7819426": {
       "title": "Integration Engineer (Chicago) ",
@@ -37178,13 +37174,13 @@
       "title": "Integration Engineer, Metronome ",
       "url": "https://stripe.com/jobs/search?gh_jid=8171222"
     },
-    "8203973": {
-      "title": "Integration Engineer, Professional Services",
-      "url": "https://stripe.com/jobs/search?gh_jid=8203973"
-    },
     "8203975": {
       "title": "Integration Engineer, Professional Services",
       "url": "https://stripe.com/jobs/search?gh_jid=8203975"
+    },
+    "8203973": {
+      "title": "Integration Engineer, Professional Services",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203973"
     },
     "8429801": {
       "title": "Integration Reliability Engineer, Payment Intelligence",
@@ -37194,17 +37190,17 @@
       "title": "Integration Reliability Engineer, Payments",
       "url": "https://stripe.com/jobs/search?gh_jid=8406660"
     },
-    "8360332": {
+    "8282171": {
       "title": "Integration Reliability Engineer, Technical Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8360332"
+      "url": "https://stripe.com/jobs/search?gh_jid=8282171"
     },
     "8186445": {
       "title": "Integration Reliability Engineer, Technical Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8186445"
     },
-    "8282171": {
+    "8360332": {
       "title": "Integration Reliability Engineer, Technical Operations",
-      "url": "https://stripe.com/jobs/search?gh_jid=8282171"
+      "url": "https://stripe.com/jobs/search?gh_jid=8360332"
     },
     "8205278": {
       "title": "Internal Audit - Operational Audit Lead, EMEA",
@@ -37238,13 +37234,13 @@
       "title": "Japan Sales Manager, Mid Market (Hunter)",
       "url": "https://stripe.com/jobs/search?gh_jid=8325019"
     },
-    "8209647": {
-      "title": "Large User Sales Managers, Platform Partnerships",
-      "url": "https://stripe.com/jobs/search?gh_jid=8209647"
-    },
     "8368638": {
       "title": "Large User Sales Managers, Platform Partnerships",
       "url": "https://stripe.com/jobs/search?gh_jid=8368638"
+    },
+    "8209647": {
+      "title": "Large User Sales Managers, Platform Partnerships",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209647"
     },
     "8509491": {
       "title": "Legal AI & Technology Partner",
@@ -37306,13 +37302,13 @@
       "title": "Manager, Recruiting and Interviewing Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8438345"
     },
-    "7896538": {
-      "title": "Manager, Sales Development",
-      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
-    },
     "8350106": {
       "title": "Manager, Sales Development",
       "url": "https://stripe.com/jobs/search?gh_jid=8350106"
+    },
+    "7896538": {
+      "title": "Manager, Sales Development",
+      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
     },
     "8370799": {
       "title": "Manager, Sales Development (Japan)",
@@ -37374,13 +37370,13 @@
       "title": "Market Researcher, Pricing Strategy",
       "url": "https://stripe.com/jobs/search?gh_jid=8461052"
     },
-    "8333074": {
-      "title": "Master's Machine Learning Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333074"
-    },
     "8333122": {
       "title": "Master's Machine Learning Engineer, Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+    },
+    "8333074": {
+      "title": "Master's Machine Learning Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8333074"
     },
     "8022713": {
       "title": "ML Engineer Manager, AI Conversation Platform",
@@ -37502,13 +37498,13 @@
       "title": "Payments Fraud Investigator",
       "url": "https://stripe.com/jobs/search?gh_jid=8486948"
     },
-    "8405746": {
-      "title": "Payments Performance Strategist",
-      "url": "https://stripe.com/jobs/search?gh_jid=8405746"
-    },
     "8405752": {
       "title": "Payments Performance Strategist",
       "url": "https://stripe.com/jobs/search?gh_jid=8405752"
+    },
+    "8405746": {
+      "title": "Payments Performance Strategist",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405746"
     },
     "8374754": {
       "title": "Payments Performance Strategist, Fraud ",
@@ -37518,13 +37514,13 @@
       "title": "Payments Performance Strategist, LATAM",
       "url": "https://stripe.com/jobs/search?gh_jid=8155386"
     },
-    "8439340": {
-      "title": "People Consultant",
-      "url": "https://stripe.com/jobs/search?gh_jid=8439340"
-    },
     "7866374": {
       "title": "People Consultant",
       "url": "https://stripe.com/jobs/search?gh_jid=7866374"
+    },
+    "8439340": {
+      "title": "People Consultant",
+      "url": "https://stripe.com/jobs/search?gh_jid=8439340"
     },
     "8227572": {
       "title": "People Operations Systems Administrator",
@@ -37562,13 +37558,13 @@
       "title": "People Systems Recruiting Administrator",
       "url": "https://stripe.com/jobs/search?gh_jid=8469541"
     },
-    "8328664": {
-      "title": "PhD Machine Learning Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328664"
-    },
     "8328662": {
       "title": "PhD Machine Learning Engineer, Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+    },
+    "8328664": {
+      "title": "PhD Machine Learning Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664"
     },
     "8404125": {
       "title": "Platform Partner Marketing Manager",
@@ -37606,13 +37602,13 @@
       "title": "Product Designer, Treasury",
       "url": "https://stripe.com/jobs/search?gh_jid=8205126"
     },
-    "8332681": {
-      "title": "Product Design Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332681"
-    },
     "8332683": {
       "title": "Product Design Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+    },
+    "8332681": {
+      "title": "Product Design Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332681"
     },
     "8260290": {
       "title": "Product Design Manager, Treasury ",
@@ -37922,13 +37918,13 @@
       "title": "Sales Manager, Account Executives - Startups (Grower)",
       "url": "https://stripe.com/jobs/search?gh_jid=7368924"
     },
-    "8326189": {
-      "title": "Sales Manager, Billing",
-      "url": "https://stripe.com/jobs/search?gh_jid=8326189"
-    },
     "8156998": {
       "title": "Sales Manager, Billing",
       "url": "https://stripe.com/jobs/search?gh_jid=8156998"
+    },
+    "8326189": {
+      "title": "Sales Manager, Billing",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326189"
     },
     "8195478": {
       "title": "Sales Manager, CEE",
@@ -38006,13 +38002,13 @@
       "title": "Scale Partner Marketing Lead",
       "url": "https://stripe.com/jobs/search?gh_jid=8175627"
     },
-    "8237526": {
-      "title": "SDC Recruiter",
-      "url": "https://stripe.com/jobs/search?gh_jid=8237526"
-    },
     "8288879": {
       "title": "SDC Recruiter",
       "url": "https://stripe.com/jobs/search?gh_jid=8288879"
+    },
+    "8237526": {
+      "title": "SDC Recruiter",
+      "url": "https://stripe.com/jobs/search?gh_jid=8237526"
     },
     "8318719": {
       "title": "Second-Line Manager, Enterprise Sales",
@@ -38114,13 +38110,13 @@
       "title": "Software Engineer, Financial Business Insights",
       "url": "https://stripe.com/jobs/search?gh_jid=7543868"
     },
-    "8130883": {
-      "title": "Software Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130883"
-    },
     "8130867": {
       "title": "Software Engineer, Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8130867"
+    },
+    "8130883": {
+      "title": "Software Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130883"
     },
     "8130807": {
       "title": "Software Engineer, Intern ",
@@ -38146,25 +38142,25 @@
       "title": "Software Engineer, Money Movement ",
       "url": "https://stripe.com/jobs/search?gh_jid=7208537"
     },
-    "8202299": {
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8202299"
-    },
     "8157838": {
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8157838"
+    },
+    "8202299": {
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8202299"
     },
     "8130881": {
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8130881"
     },
-    "8128744": {
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8128744"
-    },
     "8130922": {
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8130922"
+    },
+    "8128744": {
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128744"
     },
     "8130927": {
       "title": "Software Engineer, New Grad - Frontend",
@@ -38482,10 +38478,6 @@
       "title": "Staff Program Manager, Security Business Enablement",
       "url": "https://stripe.com/jobs/search?gh_jid=8488861"
     },
-    "8356917": {
-      "title": "Staff Security Engineer, Abuse Control",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356917"
-    },
     "8174963": {
       "title": "Staff Security Engineer, Abuse Control",
       "url": "https://stripe.com/jobs/search?gh_jid=8174963"
@@ -38494,13 +38486,17 @@
       "title": "Staff Security Engineer, Abuse Control",
       "url": "https://stripe.com/jobs/search?gh_jid=8211180"
     },
+    "8356916": {
+      "title": "Staff Security Engineer, Abuse Control",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356916"
+    },
     "8356912": {
       "title": "Staff Security Engineer, Abuse Control",
       "url": "https://stripe.com/jobs/search?gh_jid=8356912"
     },
-    "8356916": {
+    "8356917": {
       "title": "Staff Security Engineer, Abuse Control",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356916"
+      "url": "https://stripe.com/jobs/search?gh_jid=8356917"
     },
     "8417797": {
       "title": "Staff Software Engineer, Batch Compute",
@@ -38686,14 +38682,6 @@
       "title": "Technical Recruiter, OpenRouter (Fixed Term)",
       "url": "https://stripe.com/jobs/search?gh_jid=8404144"
     },
-    "7377101": {
-      "title": "Technical Solutions Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=7377101"
-    },
-    "8368656": {
-      "title": "Technical Solutions Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368656"
-    },
     "7917880": {
       "title": "Technical Solutions Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=7917880"
@@ -38701,6 +38689,14 @@
     "7919030": {
       "title": "Technical Solutions Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=7919030"
+    },
+    "8368656": {
+      "title": "Technical Solutions Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=8368656"
+    },
+    "7377101": {
+      "title": "Technical Solutions Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=7377101"
     },
     "7718947": {
       "title": "Tech Operations Associate, New Grad (Mexico)",
